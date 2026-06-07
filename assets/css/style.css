@@ -1,0 +1,200 @@
+/* Estilos personalizados para MOKANA POS */
+
+/* Sin animación al pasar el cursor en botones */
+.btn,
+.btn-group .btn,
+a.btn,
+button.btn {
+    transition: none !important;
+}
+
+.btn:hover,
+.btn:focus,
+.btn:active,
+.btn-check:checked + .btn {
+    transform: none !important;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.card {
+    border: none;
+}
+
+/* Sin animación al pasar el cursor en tarjetas y secciones */
+.card,
+.module-card,
+.mesa-card,
+.product-card {
+    transition: none !important;
+}
+
+.card:hover,
+.module-card:hover,
+.mesa-card:hover,
+.product-card:hover {
+    transform: none !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.table th {
+    border-top: none;
+}
+
+/* ======================================================
+   MÓDULO DE MESAS
+   ====================================================== */
+
+.mesa-legend {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    background: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.05);
+}
+
+.mesa-legend__dot {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.mesa-legend--available .mesa-legend__dot {
+    background-color: #28a745;
+}
+
+.mesa-legend--occupied .mesa-legend__dot {
+    background-color: #dc3545;
+}
+
+.mesa-legend--reserved .mesa-legend__dot {
+    background-color: #ffc107;
+}
+
+.mesa-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 2px solid transparent;
+}
+
+.mesa-card--available {
+    border-color: #28a745;
+    background: linear-gradient(180deg, #ffffff 0%, #f0fff4 100%);
+}
+
+.mesa-card--occupied {
+    border-color: #dc3545;
+    background: linear-gradient(180deg, #ffffff 0%, #fff5f5 100%);
+}
+
+.mesa-card--reserved {
+    border-color: #ffc107;
+    background: linear-gradient(180deg, #ffffff 0%, #fffdf0 100%);
+}
+
+.mesa-card--available .mesa-card__status {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.mesa-card--occupied .mesa-card__status {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.mesa-card--reserved .mesa-card__status {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.mesa-card__link {
+    color: inherit;
+}
+
+.mesa-card__icon {
+    width: 4rem;
+    height: 4rem;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.mesa-card--available .mesa-card__icon {
+    color: #28a745;
+    background: rgba(40, 167, 69, 0.12);
+}
+
+.mesa-card--occupied .mesa-card__icon {
+    color: #dc3545;
+    background: rgba(220, 53, 69, 0.12);
+}
+
+.mesa-card--reserved .mesa-card__icon {
+    color: #856404;
+    background: rgba(255, 193, 7, 0.2);
+}
+
+.mesa-card__title {
+    font-weight: 700;
+}
+
+.mesa-card__meta,
+.mesa-card__capacity {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.mesa-card__order-info {
+    font-size: 0.8125rem;
+}
+
+/* Pedido activo */
+.pedido-summary .order-item:last-child {
+    border-bottom: none !important;
+}
+
+.qty-control input {
+    max-width: 3.5rem;
+}
+
+/* Módulo de caja */
+.caja-summary-card .card-body {
+    padding: 1.25rem;
+}
+
+.caja-summary-card h4 {
+    font-weight: 800;
+}
+
+/* Ajustes para dispositivos móviles */
+@media (max-width: 768px) {
+    .card-title {
+        font-size: 1rem;
+    }
+
+    .mesa-card__icon {
+        width: 3rem;
+        height: 3rem;
+        font-size: 1.25rem;
+    }
+}

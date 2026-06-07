@@ -1,0 +1,133 @@
+/* Módulo usuarios — permisos ON/OFF */
+
+.usuarios-tabs .nav-link {
+    font-weight: 600;
+}
+
+.permission-section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.permission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.permission-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 1rem 1.1rem;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 88px;
+}
+
+.permission-card__info {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+.permission-card__icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.1rem;
+}
+
+.permission-card__name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.15rem;
+}
+
+.permission-card__desc {
+    font-size: 0.78rem;
+    color: #6c757d;
+    line-height: 1.3;
+}
+
+.permission-card.is-on {
+    border-color: rgba(25, 135, 84, 0.35);
+    background: linear-gradient(180deg, #fff 0%, #f0fff4 100%);
+}
+
+.permission-card.is-off {
+    opacity: 0.92;
+}
+
+.permission-switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.permission-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.permission-switch__slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #cbd5e1;
+    border-radius: 999px;
+    transition: none;
+}
+
+.permission-switch__slider::before {
+    content: '';
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    transition: none;
+}
+
+.permission-switch input:checked + .permission-switch__slider {
+    background: #198754;
+}
+
+.permission-switch input:checked + .permission-switch__slider::before {
+    transform: translateX(24px);
+}
+
+.permission-switch input:focus-visible + .permission-switch__slider {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+.user-meta-list {
+    font-size: 0.875rem;
+}
+
+.user-meta-list dt {
+    color: #6c757d;
+    font-weight: 500;
+}
+
+@media (max-width: 576px) {
+    .permission-grid {
+        grid-template-columns: 1fr;
+    }
+}
